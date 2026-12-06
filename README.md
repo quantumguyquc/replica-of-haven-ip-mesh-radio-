@@ -17,4 +17,4 @@ step 4. insert the Alfa AWUS036AXML into the usb port on the Raspberry Pi 4 1GB.
 step 5. insert the ethernet cable from the starlink into the Raspberry Pi 4 1GB ethernet port. 
 
 <img width="376" height="183" alt="image" src="https://github.com/user-attachments/assets/34a102c3-e629-4042-a901-b58918d076e1" />
-this should be a close example of what it should look like taken from Data Slayer's youtube. but with a internet backup 
+this should be a close example of what it should look like taken from Data Slayer's youtube. With a internet backup from starlink to stream wifi on sub GHZ which will allow for much more range.
