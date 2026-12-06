@@ -2,12 +2,11 @@
 ip mesh radio that can send video data over sub GHZ frequencies. 
 this project is based off of Data Slayer's ip mesh radio project.
 # list of items needed 
-1. Seeed Studio XIAO ESP32S3 (Pre-Soldered)
-2. Waterproof 5.8dBi Meshtastic Lora 915MHz Solar Node/Repeaters/Module Devices Fiberglass Antenna(Black Colour) with N Male Connector & IPEX/u.fl Adapter Cable, Slinkdsco
-3. Waveshare SX1302 915M LoRaWAN Gateway HAT Compatible with Raspberry Pi 5/4B/3B/Zero/Zero W/Zero 2W/Pico/Pico W/Pico WH, Standard Mini-PCIe Socket, Long Range Transmission, Multi-Band Support
-4. Raspberry Pi 5 4GB
-5. Alfa AWUS036AXML
-6. SpaceX Starlink Gen 3 (4 X) Standard Kit: High-Speed, Low-Latency Wi-Fi 6 Router Satellite Internet Kit
+1. Waterproof 5.8dBi Meshtastic Lora 915MHz Solar Node/Repeaters/Module Devices Fiberglass Antenna(Black Colour) with N Male Connector & IPEX/u.fl Adapter Cable, Slinkdsco
+2. Waveshare SX1302 915M LoRaWAN Gateway HAT Compatible with Raspberry Pi 5/4B/3B/Zero/Zero W/Zero 2W/Pico/Pico W/Pico WH, Standard Mini-PCIe Socket, Long Range Transmission, Multi-Band Support
+3. Raspberry Pi 5 4GB
+4. Alfa AWUS036AXML
+5. SpaceX Starlink Gen 3 (4 X) Standard Kit: High-Speed, Low-Latency Wi-Fi 6 Router Satellite Internet Kit
 # How to build 
 step 1. put the Waveshare SX1302 915M LoRaWAN Gateway HAT on the Raspberry Pi 5 4GB
 step 3. attach the waterproof 5.8dBi Meshtastic Lora 915MHz Fiberglass Antenna to the Seeed Studio Wio-WM6108 Wi-Fi HaLow mini-PCIe IoT radio module using the U.FL to RP-SMA Female Pigtail Extension Cable MHF1 for Mini PCIe
