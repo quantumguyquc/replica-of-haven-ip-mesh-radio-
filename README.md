@@ -1,6 +1,6 @@
 # replica-of-haven-ip-mesh-radio-
 ip mesh radio that can send video data over sub GHZ frequencies. 
-this project is based off of Data Slayer's ip mesh radio project.
+this project is based off of Data Slayer's ip mesh radio project. his youtub DataSlayerMedia 
 # list of items needed 
 1. Waterproof 5.8dBi Meshtastic Lora 915MHz Solar Node/Repeaters/Module Devices Fiberglass Antenna(Black Colour) with N Male Connector & IPEX/u.fl Adapter Cable, Slinkdsco
 2. Waveshare SX1302 915M LoRaWAN Gateway HAT Compatible with Raspberry Pi 5/4B/3B/Zero/Zero W/Zero 2W/Pico/Pico W/Pico WH, Standard Mini-PCIe Socket, Long Range Transmission, Multi-Band Support
